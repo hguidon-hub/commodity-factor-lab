@@ -1,5 +1,7 @@
 # 🛢️ Commodity Factor Lab
 
+![monthly update](https://github.com/hguidon-hub/commodity-factor-lab/actions/workflows/monthly_update.yml/badge.svg)
+
 **Does trader positioning help machine learning predict commodity returns?** This project combines price signals with the CFTC Commitments of Traders (who holds what: producers, swap dealers, hedge funds) for 13 single-commodity ETFs. Every model is tested strictly out-of-sample, and the dashboard updates itself every month.
 
 > emlyon MSc in Finance — *Machine Learning for Finance* (G. Coqueret), 2026–27 project.
